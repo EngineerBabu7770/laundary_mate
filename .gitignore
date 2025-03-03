@@ -41,5 +41,6 @@ app-example
 secrets.ts
 /secrets.ts
 ./secrets.ts
+secrets.ts
 .env
 !.env.sample
