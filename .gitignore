@@ -37,8 +37,9 @@ yarn-error.*
 
 app-example
 
-.secrets
-secrets
-/secrets
+.secrets.ts 
+secrets.ts 
+/secrets.ts
+./secrets.ts 
 .env
 !.env.sample
