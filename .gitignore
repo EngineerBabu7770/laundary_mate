@@ -42,5 +42,6 @@ secrets.ts
 /secrets.ts
 ./secrets.ts
 secrets.ts
+config.bat
 .env
 !.env.sample
